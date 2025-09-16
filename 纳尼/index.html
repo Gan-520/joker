@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.7.1/jquery.js"></script>
+</head>
+<body>
+    
+
+    <script src="./index.js">
+        //数组去重函数
+        function unique(arr){
+            var res =[]
+            for(var i = 0;i < arr.length;i++){
+                if(res.indexOf(arr[i]) == -1){
+                    res.push(arr[i])
+                }
+            }
+            return res;
+        }
+
+        function unique2(arr){
+            return Array.from(new Set(arr));
+        }
+    </script>
+    <script src="./2.js"></script>
+    
+
+
+</body>
+</html>
